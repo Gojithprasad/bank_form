@@ -26,13 +26,61 @@ body {
 }
 
 .bank-logo { height: 70px; }
+/* ===============================
+   BANK LOGO – RESPONSIVE (3 VIEWS)
+================================ */
 
+/* Desktop (default) */
+.bank-logo {
+  height: 70px;
+  width: auto;
+}
+
+/* Tablet */
+@media (max-width: 991px) and (min-width: 577px) {
+  .bank-logo {
+    height: 56px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .bank-logo {
+    height: 48px;
+  }
+}
+
+
+/* ===============================
+   BANK NAME – RESPONSIVE (3 VIEWS)
+================================ */
+
+/* Desktop (default) */
 .bank-name-en,
 .bank-name-ar {
   font-size: 18px;
   font-weight: bold;
   color: #4b1d5f;
+  line-height: 1.2;
 }
+
+/* Tablet */
+@media (max-width: 991px) and (min-width: 577px) {
+  .bank-name-en,
+  .bank-name-ar {
+    font-size: 16px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .bank-name-en,
+  .bank-name-ar {
+    font-size: 13px;
+    
+  }
+}
+
 
 .title-box {
   background: #4b1d5f;
