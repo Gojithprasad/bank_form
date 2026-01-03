@@ -1,0 +1,380 @@
+body {
+  background: #f4f6f8;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  color: #000;
+}
+
+.page-wrapper {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* Header */
+.div-1-header {
+  border-bottom: 1px solid #000;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+
+.brand-row {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.bank-logo { height: 70px; }
+
+.bank-name-en,
+.bank-name-ar {
+  font-size: 18px;
+  font-weight: bold;
+  color: #4b1d5f;
+}
+
+.title-box {
+  background: #4b1d5f;
+  color: #fff;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+.ar {
+  display: block;
+  font-size: 11px;
+  color: #000;
+  margin-top: 2px;
+}
+
+.en {
+  display: block;
+  font-size: 11px;
+  margin-top: 2px;
+}
+/* ===============================
+   HEADER RESPONSIVE FIX
+================================ */
+
+/* Tablet view */
+@media (max-width: 991px) {
+
+  /* Remove QR column space */
+  .div-1-header .col-lg-2 {
+    display: none;
+  }
+
+  /* Balance left & right blocks */
+  .div-1-header .col-lg-5 {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+/* ===============================
+   QR IMAGE – RESPONSIVE (3 VIEWS)
+================================ */
+
+/* Desktop (default) */
+.qr-image {
+  height: 65px;
+  display: block;
+}
+
+/* Tablet */
+@media (max-width: 991px) and (min-width: 577px) {
+  .qr-image {
+    height: 50px;
+    display: block;
+  }
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+  .qr-image {
+    display: none;
+  }
+}
+
+/* Sections */
+.section-header {
+  background: #4b1d5f;
+  color: #fff;
+  padding: 6px 10px;
+  margin: 16px 0 10px;
+}
+
+/* Checkbox */
+.checkbox-row {
+  display: flex;
+  gap: 12px;
+}
+/* Inputs */
+.line-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #000;
+  background: #f2f4f6;
+  height: 36px;
+  margin-bottom: 8px;
+}
+
+.cell-input {
+  width: 28px;
+  height: 28px;
+  border: 1px solid #000;
+  background: #f2f4f6;
+  text-align: center;
+}
+/* Table */
+/* ===============================
+   TABLE WRAPPER
+================================ */
+
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+/* ===============================
+   TABLE BASE
+================================ */
+
+.nationality-table {
+  width: 100%;
+  min-width: 640px;          /* 🔑 keeps 4 columns visible */
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+/* ===============================
+   COLUMN WIDTHS (CORRECT)
+================================ */
+
+.nationality-table th:nth-child(1),
+.nationality-table td:nth-child(1) {
+  width: 10%;
+}
+
+.nationality-table th:nth-child(2),
+.nationality-table td:nth-child(2) {
+  width: 25%;
+}
+
+.nationality-table th:nth-child(3),
+.nationality-table td:nth-child(3) {
+  width: 25%;
+}
+
+.nationality-table th:nth-child(4),
+.nationality-table td:nth-child(4) {
+  width: 40%;
+}
+
+/* ===============================
+   HEADER
+================================ */
+
+.nationality-table th {
+  border: 1px solid #000;
+  font-weight: 600;
+  font-size: 13px;
+  text-align: center;
+  padding: 8px 6px;
+  background: #f8f8f8;
+}
+
+/* ===============================
+   BODY CELLS
+================================ */
+
+.nationality-table td {
+  border: 1px solid #000;
+  padding: 0;
+  height: 44px;
+}
+
+/* ===============================
+   INPUTS INSIDE TABLE
+================================ */
+
+.table-input {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #f2f4f6;
+  padding: 6px 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.table-input.center {
+  text-align: center;
+}
+
+/* ===============================
+   MOBILE SAFETY
+================================ */
+
+@media (max-width: 576px) {
+  .nationality-table {
+    min-width: 640px;   /* forces horizontal scroll ONLY for table */
+  }
+}
+
+
+/* Mobile */
+@media (max-width: 576px) {
+  .page-wrapper {
+    padding: 16px;
+  }
+
+  .page-footer {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+
+/* ===============================
+   NET WORTH RESPONSIVE TABLE
+================================ */
+
+.networth-table-wrapper {
+  width: 100%;
+  overflow-x: auto;        /* 🔑 RESPONSIVE KEY */
+}
+
+/* TABLE */
+.networth-table {
+  width: 100%;
+  min-width: 720px;        /* 🔑 preserves layout */
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.networth-table td {
+  border: 1px solid #000;
+  padding: 8px 10px;
+  vertical-align: middle;
+}
+
+/* LEFT LABEL */
+.networth-label {
+  width: 28%;
+  font-weight: normal;
+}
+
+/* CHECKBOX CELLS */
+.networth-table label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.2;
+}
+
+/* CHECKBOX */
+.networth-table input[type="checkbox"] {
+  width: 13px;
+  height: 13px;
+  margin-top: 2px;
+}
+
+/* ARABIC */
+.networth-table .ar {
+  display: block;
+  font-size: 11px;
+  margin-top: 2px;
+}
+
+/* BRANCH INPUT */
+.branch-input {
+  width: 100%;
+  border: none;
+  border-bottom: 1px solid #000;
+  height: 22px;
+  background: #f2f4f6;
+  outline: none;
+}
+
+/* ===============================
+   MOBILE UX (OPTIONAL POLISH)
+================================ */
+
+@media (max-width: 576px) {
+  .networth-table-wrapper {
+    padding-bottom: 6px;
+  }
+}
+
+
+/* ===============================
+   FOOTER WRAPPER
+================================ */
+
+.footer-wrapper {
+  margin-top: 90px;
+}
+
+/* ===============================
+   FOOTER GRID (LOCKED)
+================================ */
+
+.bank-footer {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; /* 🔒 NEVER CHANGES */
+  gap: 12px;
+  font-size: 11px;
+  line-height: 1.35;
+  border-top: 1px solid #000;
+  padding-top: 8px;
+}
+
+/* LEFT */
+.footer-left {
+  text-align: left;
+}
+
+/* CENTER */
+.footer-center {
+  text-align: center;
+  white-space: nowrap;
+  font-weight: 600;
+}
+
+/* RIGHT (ARABIC) */
+.footer-right {
+  text-align: right;
+  direction: rtl;
+}
+
+/* ===============================
+   SMALL SCREEN TUNING (NO LAYOUT CHANGE)
+================================ */
+
+@media (max-width: 768px) {
+  .bank-footer {
+    font-size: 5px;   /* 🔑 scale text, not layout */
+  }
+}
+
+@media (max-width: 576px) {
+  .bank-footer {
+    font-size: 2.5px;
+  }
+}
+
+
+/* ===============================
+   RESPONSIVE (SAFE)
+================================ */
+
+@media (max-width: 768px) {
+  .bank-footer-table {
+    min-width: 720px; /* keep structure */
+  }
+
+  .footer-wrapper {
+    overflow-x: auto;
+  }
+}
